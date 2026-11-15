@@ -404,6 +404,30 @@ literal "true"
 \end_layout
 
 \begin_layout Standard
+\begin_inset CommandInset href
+LatexCommand href
+name "https://in.pinterest.com/rajatkalia1/"
+target "https://in.pinterest.com/rajatkalia1/"
+literal "true"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset href
+LatexCommand href
+name "https://hnclan.tumblr.com/"
+target "https://hnclan.tumblr.com/"
+literal "true"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
 Blogs
 \end_layout
 
@@ -46964,7 +46988,7 @@ plot(t,sq);
 \end_layout
 
 \begin_layout Standard
-Thx.
+Thanx.
 \end_layout
 
 \begin_layout Standard
@@ -46975,7 +46999,7 @@ Thx.
 \end_layout
 
 \begin_layout Standard
-Thx.
+Thanx.
 \end_layout
 
 \begin_layout Standard

@@ -1,5 +1,5 @@
-#LyX 2.4 created this file. For more info see https://www.lyx.org/
-\lyxformat 620
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
 \begin_document
 \begin_header
 \save_transient_properties true
@@ -58,11 +58,19 @@ theorems-std
 \use_indices false
 \paperorientation portrait
 \suppress_date false
-\justification true
-\use_refstyle 0
+\justification default
+\crossref_package prettyref
 \use_formatted_ref 0
 \use_minted 0
 \use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
 \index Index
 \shortcut idx
 \color #008000
@@ -92,6 +100,7 @@ theorems-std
 \html_be_strict false
 \docbook_table_output 0
 \docbook_mathml_prefix 1
+\docbook_mathml_version 0
 \end_header
 
 \begin_body
@@ -102,7 +111,7 @@ SETS,
 \end_layout
 
 \begin_layout Author
-Rajat Kalia( Content Expert ) and Manish Kalia
+Rajat Kalia
 \end_layout
 
 \begin_layout Date
@@ -118,14 +127,7 @@ Rajat Kalia( Content Expert ) and Manish Kalia
 \end_layout
 
 \begin_layout Address
-SCO 3 ,
- Sector 20-D,
- Chandigarh,
- 160020
-\end_layout
-
-\begin_layout Address
-SCO 24,
+SCO 24(TF),
  Sector 41-D,
  Chandigarh ,
  160036
@@ -1839,7 +1841,7 @@ e=\dfrac{\left(x+1\right)\left(x-1\right)\left(x-3\right)}{x-2}
 
 \begin_layout Standard
 \begin_inset Graphics
-	filename F:/DataBack/projects/Images/CC/M/1.1e/Images(Calculus)/ImagesReduced/GraphicWavey-Curve.jpg
+	filename ../../Images/CC/M/1.1e/Images(Calculus)/ImagesReduced/GraphicWavey-Curve.jpg
 	scale 50
 
 \end_inset
@@ -2177,7 +2179,7 @@ The critical points of this expression are
 
 \begin_layout Standard
 \begin_inset Graphics
-	filename F:/DataBack/projects/Images/CC/M/1.1e/Images(Calculus)/ImagesReduced/GraphicWavey-Curve-Example.jpg
+	filename ../../Images/CC/M/1.1e/Images(Calculus)/ImagesReduced/GraphicWavey-Curve-Example.jpg
 	scale 50
 
 \end_inset
@@ -3121,7 +3123,7 @@ critical points.
 
 \begin_layout Quote
 \begin_inset Graphics
-	filename F:/DataBack/projects/Images/CC/M/1.1e/Images(Calculus)/ImagesReduced/Graphic-Modulus-Critical-Points.jpg
+	filename ../../Images/CC/M/1.1e/Images(Calculus)/ImagesReduced/Graphic-Modulus-Critical-Points.jpg
 	scale 50
 
 \end_inset
@@ -3370,7 +3372,7 @@ Now in this case,
 
 \begin_layout Quote
 \begin_inset Graphics
-	filename F:/DataBack/projects/Images/CC/M/1.1e/Images(Calculus)/ImagesReduced/Graphic-Modulus-Question.jpg
+	filename ../../Images/CC/M/1.1e/Images(Calculus)/ImagesReduced/Graphic-Modulus-Question.jpg
 	scale 50
 
 \end_inset
@@ -5057,7 +5059,7 @@ The critical points in this case are
 
 \size footnotesize
 \begin_inset Graphics
-	filename F:/DataBack/projects/Images/CC/M/1.1e/Images(Calculus)/ImagesReduced/Graphic-Comp-AP-Modulus-Critical-Points.jpg
+	filename ../../Images/CC/M/1.1e/Images(Calculus)/ImagesReduced/Graphic-Comp-AP-Modulus-Critical-Points.jpg
 	scale 50
 
 \end_inset
@@ -6839,14 +6841,6 @@ Q4:
 
 \end_deeper
 \begin_layout Quote
-\begin_inset CommandInset index_print
-LatexCommand printindex
-type "idx"
-name "Index"
-literal "true"
-
-\end_inset
-
 
 \end_layout
 
